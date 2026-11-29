@@ -229,6 +229,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -270,4 +271,8 @@ My leetcode solutions
 |  |
 | ------- |
 | [3331-find-subtree-sizes-after-changes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
