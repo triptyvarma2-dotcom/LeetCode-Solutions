@@ -62,6 +62,7 @@ My leetcode solutions
 | [0912-sort-an-array](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1357-apply-discount-every-n-orders](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1748-sum-of-unique-elements](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -87,6 +88,7 @@ My leetcode solutions
 | [0645-set-mismatch](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0981-time-based-key-value-store](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1207-unique-number-of-occurrences](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1357-apply-discount-every-n-orders](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1748-sum-of-unique-elements](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -263,6 +265,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0981-time-based-key-value-store](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0981-time-based-key-value-store) |
+| [1357-apply-discount-every-n-orders](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Tree
 |  |
 | ------- |
