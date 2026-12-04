@@ -125,6 +125,7 @@ My leetcode solutions
 | [0981-time-based-key-value-store](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
@@ -153,6 +154,7 @@ My leetcode solutions
 | [0349-intersection-of-two-arrays](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
