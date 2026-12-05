@@ -125,6 +125,7 @@ My leetcode solutions
 | [0981-time-based-key-value-store](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
@@ -231,6 +232,7 @@ My leetcode solutions
 | ------- |
 | [0054-spiral-matrix](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union-Find
 |  |
 | ------- |
@@ -250,6 +252,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
