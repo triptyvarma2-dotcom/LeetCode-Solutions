@@ -69,6 +69,7 @@ My leetcode solutions
 | [1748-sum-of-unique-elements](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [2097-valid-arrangement-of-pairs](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2256-minimum-average-difference](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -209,6 +210,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Quicksort
 |  |
 | ------- |
