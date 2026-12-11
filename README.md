@@ -22,6 +22,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0779-k-th-symbol-in-grammar](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Array
@@ -257,6 +258,7 @@ My leetcode solutions
 | ------- |
 | [0002-add-two-numbers](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 ## Stack
 |  |
