@@ -16,6 +16,7 @@ My leetcode solutions
 | ------- |
 | [0136-single-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [0779-k-th-symbol-in-grammar](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Recursion
@@ -59,6 +60,7 @@ My leetcode solutions
 | [0229-majority-element-ii](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -163,6 +165,7 @@ My leetcode solutions
 | [0141-linked-list-cycle](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0283-move-zeroes](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -180,6 +183,7 @@ My leetcode solutions
 | [0162-find-peak-element](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
@@ -363,4 +367,9 @@ My leetcode solutions
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/triptyvarma2-dotcom/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
